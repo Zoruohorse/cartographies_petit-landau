@@ -95,39 +95,45 @@
     "source_id": "actor_0010",
     "target_id": "project_petit_landau",
     "type": "supports",
-    "summary": "Olivier Becht décrit son rôle d'intermédiaire entre Microsoft et des acteurs territoriaux français pour trouver un site après des recherches difficiles.",
+    "summary": "Olivier Becht défend les retombées économiques locales du projet et son rôle d'intermédiaire ; la presse du 30 novembre rappelle sa défense de l'investissement et de l'effet d'entraînement. Les emplois et recettes restent annoncés.",
     "certainty": "medium",
     "status": "documented",
     "evidence_ids": [
+      "pl_proof_20261207_est",
       "pl_proof_009"
     ],
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "pl_relation_009",
     "source_id": "actor_0011",
     "target_id": "project_petit_landau",
     "type": "opposes",
-    "summary": "Le collectif organise les mobilisations des 22 juin, 28 août, 19 septembre et 12 octobre contre l'implantation de Microsoft et demande davantage de débat.",
+    "summary": "IA pas moyen poursuit la contestation de l'implantation Microsoft. Le reportage RTS montre, selon sa transcription, un atelier d'affiches et le soutien à Thomas Giroux ; critiques de l'emploi annoncé, des déchets et des ressources. Le 30 novembre le collectif est cité parmi les demandeurs de moratoire, sans recours propre confirmé.",
     "certainty": "medium",
     "status": "documented",
     "evidence_ids": [
+      "pl_proof_20261207_collectif",
+      "pl_proof_20261207_est",
       "pl_proof_010"
     ],
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "pl_relation_010",
     "source_id": "actor_0012",
     "target_id": "project_petit_landau",
     "type": "opposes",
-    "summary": "Alsace Nature oppose publiquement au projet et demande moratoire et transparence; un recours est annoncé, sans jugement démontré.",
+    "summary": "Alsace Nature maintient son opposition et ses demandes de moratoire et de transparence ; le 30 novembre la presse annonce un recours contre l'autorisation environnementale du 15 octobre d'ici mi-décembre. Aucun dépôt confirmé au 7 décembre. NABU Freiburg exprime sa solidarité dès le 3 juin.",
     "certainty": "medium",
     "status": "documented",
     "evidence_ids": [
+      "pl_proof_20261207_2",
+      "pl_proof_20261207_est",
+      "pl_proof_20261207_nabu",
       "pl_proof_011"
     ],
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "pl_relation_011",
@@ -160,13 +166,16 @@
     "source_id": "actor_0017",
     "target_id": "project_petit_landau",
     "type": "supports",
-    "summary": "Microsoft annonce un investissement supérieur à deux milliards d'euros en Alsace et porte le futur centre de données cloud/IA.",
+    "summary": "Microsoft porte le projet cloud/IA, avec investissement annoncé de l'ordre de 2 Md€ et 200 emplois directs permanents selon la presse. La commune de Bad Bellingen annonce sa présentation publique le 8 décembre ; ni tenue ni résultat constatés au 7 décembre.",
     "certainty": "medium",
     "status": "documented",
     "evidence_ids": [
+      "pl_proof_20261207_2",
+      "pl_proof_20261207_est",
+      "pl_proof_20261207_bad",
       "pl_proof_016"
     ],
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "pl_relation_014",
@@ -277,13 +286,14 @@
     "source_id": "actor_0034",
     "target_id": "project_petit_landau",
     "type": "supports",
-    "summary": "Le conseil municipal de Petit-Landau vote le 7 juillet par quatorze voix pour et une abstention.",
+    "summary": "Le conseil municipal de Petit-Landau vote favorablement le 7 juillet ; il évoque le 3 novembre un comité consultatif sur la passerelle franco-allemande, susceptible d'intégrer une conduite de chaleur. Aucun financement ni convention de chaleur confirmé.",
     "certainty": "medium",
     "status": "documented",
     "evidence_ids": [
+      "pl_proof_20261207_3",
       "pl_proof_028"
     ],
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "pl_relation_023",
@@ -524,26 +534,28 @@
     "source_id": "actor_0054",
     "target_id": "project_petit_landau",
     "type": "opposes",
-    "summary": "Thomas Giroux, habitant de Petit-Landau interrogé par la RTS, affiche son opposition et explique participer à une pétition, inquiet des nuisances et des terres agricoles.",
+    "summary": "Thomas Giroux, riverain de Petit-Landau, s'oppose au site, lance une pétition et installe des affiches pour sensibiliser. Il redoute bruit, impacts sur les milieux naturels et artificialisation. Son chiffre électrique est une estimation militante au dénominateur non précisé.",
     "certainty": "medium",
     "status": "documented",
     "evidence_ids": [
+      "pl_proof_20261207_giroux",
       "pl_proof_048"
     ],
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "pl_relation_042",
     "source_id": "actor_0055",
     "target_id": "project_petit_landau",
     "type": "position_on",
-    "summary": "Mathieu Herrmann, agriculteur biologique sur les parcelles concernées, exprime une inquiétude sur la chaleur et l'agriculture, sans rejeter par principe l'infrastructure numérique.",
+    "summary": "Mathieu Herrmann, agriculteur biologique, cultive 11 ha selon le reportage RTS et exprime des craintes concernant la chaleur et le rendement agricole. Il reconnaît l'importance du numérique ; pas de rejet de principe ni de perte de rendement mesurée attribués.",
     "certainty": "medium",
     "status": "documented",
     "evidence_ids": [
+      "pl_proof_20261207_herrmann",
       "pl_proof_049"
     ],
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "pl_relation_043",
@@ -1008,14 +1020,16 @@
     "source_id": "actor_0064",
     "target_id": "project_petit_landau",
     "type": "associated_with",
-    "summary": "Possible passage de chaleur via une passerelle Petit-Landau–Bad Bellingen, non contractualisé.",
+    "summary": "Carsten Vogelpohl, maire de Bad Bellingen, évoque une passerelle piétons-cyclistes susceptible de supporter une conduite de chaleur. La municipalité annonce une réunion avec Microsoft et ses avocats le 8 décembre ; aucun avis personnel sur le projet ni décision de recours déduit de ces démarches.",
     "certainty": "medium",
     "status": "documented",
     "evidence_ids": [
+      "pl_proof_20261207_3",
+      "pl_proof_20261207_bad",
       "pl_proof_067",
       "pl_proof_058"
     ],
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "pl_relation_079",
@@ -1029,5 +1043,127 @@
       "pl_proof_067"
     ],
     "updated_at": "2026-11-07"
+  },
+  {
+    "id": "pl_relation_actor_pl_nabu",
+    "source_id": "actor_pl_nabu",
+    "target_id": "project_petit_landau",
+    "type": "opposes",
+    "summary": "Association de protection de la nature du Rhin supérieur ; demande l'arrêt de la procédure et un autre site dès le 3 juin 2026 en solidarité avec Alsace Nature. Réitère sa critique de l'autorisation en octobre. Aucun recours déposé par NABU établi.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "pl_proof_20261207_nabu",
+      "pl_proof_20261207_nabu_oct",
+      "pl_proof_20261207_est"
+    ],
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "pl_relation_actor_pl_ralf_schmidt",
+    "source_id": "actor_pl_ralf_schmidt",
+    "target_id": "project_petit_landau",
+    "type": "opposes",
+    "summary": "Président de NABU Freiburg, signataire de la prise de position bilingue du 3 juin et auteur des critiques rapportées le 26 octobre ; préconise des sites déjà artificialisés. Aucun recours personnel établi.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "pl_proof_20261207_nabu",
+      "pl_proof_20261207_nabu_oct"
+    ],
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "pl_relation_actor_pl_bad_bellingen",
+    "source_id": "actor_pl_bad_bellingen",
+    "target_id": "project_petit_landau",
+    "type": "involved",
+    "summary": "Commune allemande en face du site. Échanges sur la passerelle et récupération éventuelle de chaleur ; annonce le 4 décembre une réunion publique le 8 décembre avec Microsoft et ses avocats sur les options juridiques. Aucune décision de recours ni position globale établie.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "pl_proof_20261207_3",
+      "pl_proof_20261207_bad",
+      "pl_proof_20261207_uvp"
+    ],
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "pl_relation_actor_pl_regierungsprasidium",
+    "source_id": "actor_pl_regierungsprasidium",
+    "target_id": "project_petit_landau",
+    "type": "involved",
+    "summary": "Autorité régionale allemande indiquée comme interlocuteur dans le portail UVP pour la consultation publique du 1er juin au 3 juillet. Rôle procédural transfrontalier, pas de compétence d'autorisation française ni position politique établie.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "pl_proof_20261207_uvp"
+    ],
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "pl_relation_20261207_nabu_alsace",
+    "source_id": "actor_pl_nabu",
+    "target_id": "actor_0012",
+    "type": "associated_with",
+    "summary": "Solidarité explicite exprimée par NABU envers Alsace Nature le 3 juin ; ne prouve pas une action judiciaire commune.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "pl_proof_20261207_nabu"
+    ],
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "pl_relation_20261207_schmidt",
+    "source_id": "actor_pl_ralf_schmidt",
+    "target_id": "actor_pl_nabu",
+    "type": "represents",
+    "summary": "Président et signataire de la prise de position du 3 juin.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "pl_proof_20261207_nabu"
+    ],
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "pl_relation_20261207_vogelpohl",
+    "source_id": "actor_0064",
+    "target_id": "actor_pl_bad_bellingen",
+    "type": "represents",
+    "summary": "Maire de Bad Bellingen selon DNA.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "pl_proof_20261207_3"
+    ],
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "pl_relation_20261207_bad_microsoft",
+    "source_id": "actor_pl_bad_bellingen",
+    "target_id": "actor_0017",
+    "type": "associated_with",
+    "summary": "Présentation publique de Microsoft au conseil municipal allemand annoncée pour le 8 décembre ; pas de réunion tenue ni résultat établi au 7 décembre.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "pl_proof_20261207_bad"
+    ],
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "pl_relation_20261207_giroux_collectif",
+    "source_id": "actor_0054",
+    "target_id": "actor_0011",
+    "type": "associated_with",
+    "summary": "Soutien du collectif à Thomas Giroux rapporté dans la transcription RTS, sans adhésion formelle présumée.",
+    "certainty": "high",
+    "status": "documented",
+    "evidence_ids": [
+      "pl_proof_20261207_collectif"
+    ],
+    "updated_at": "2026-12-07"
   }
 ]

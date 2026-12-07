@@ -37,7 +37,7 @@ for t in timeline:
  assert t['event_type']==config['event_type']
  assert t['date_precision']=='day'
  dt=_date.fromisoformat(t['date'])
- assert dt<=_date(2026,11,7),'Date future'
+ assert dt<=_date.fromisoformat(j('data/meta.json')['last_updated']),'Date future'
  assert t['source_ids'],'Jalon sans source'
  for sid in t['source_ids']:
   assert sid in S and S[sid]['url'].startswith('https://'),'Source manquante'

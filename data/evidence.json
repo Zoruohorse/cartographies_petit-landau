@@ -934,5 +934,137 @@
     "source_status": "qualified",
     "verification": "article_text_from_supplied_workbook_editor_url",
     "recorded_at": "2026-11-07"
+  },
+  {
+    "id": "pl_proof_20261207_2",
+    "type": "documented_summary",
+    "text": "Le chapeau annonce un recours d'ici la mi-décembre ; 2 Md€ d'investissements, 36 ha, trois bâtiments principaux, 111 groupes diesel, 1,5 TWh/an estimés, équivalant à 91 % de la consommation résidentielle du Haut-Rhin selon DNA. Aucun dépôt de recours ni consommation réelle établi.",
+    "source_id": "pl_src_20261207_2",
+    "source_ids": [
+      "pl_src_20261207_2"
+    ],
+    "source_status": "qualified",
+    "verification": "extrait_xlsx_et_chapeau_web",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "pl_proof_20261207_3",
+    "type": "documented_summary",
+    "text": "Ressource déjà référencée. Le conseil de Petit-Landau du 3 novembre évoque la création d'un comité consultatif sur la passerelle piétons-cyclistes vers Bad Bellingen, pouvant également porter une conduite de récupération de chaleur, d'après le maire allemand. Ni vote précis, ni contrat, ni financement établis dans l'extrait.",
+    "source_id": "pl_src_20261207_3",
+    "source_ids": [
+      "pl_src_20261207_3"
+    ],
+    "source_status": "qualified",
+    "verification": "extrait_xlsx",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "pl_proof_20261207_4",
+    "type": "documented_summary",
+    "text": "Ressource déjà référencée. Séquence alsacienne : Thomas Giroux s'oppose au projet, Mathieu Herrmann exprime des craintes agricoles, IA pas moyen prépare des affiches. Les séquences suisse (Beringen/Schaffhouse) et américaine portent sur d'autres projets. La transcription fournie n'a pas été vérifiée contre la vidéo.",
+    "source_id": "pl_src_r03",
+    "source_ids": [
+      "pl_src_r03"
+    ],
+    "source_status": "qualified",
+    "verification": "transcription_xlsx_non_revisionnee",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "pl_proof_20261207_est",
+    "type": "documented_summary",
+    "text": "Reprise du même article du 30 novembre, texte plus complet. Alsace Nature annonce une démarche contentieuse contre l'arrêté préfectoral d'ici mi-décembre. Alsace Nature, IA pas moyen et NABU sont cités dans les demandes de moratoire. Olivier Becht défend les retombées locales ; 200 emplois directs permanents annoncés ; chantier prévu fin 2027. Aucun dépôt ou réalisation établi.",
+    "source_id": "pl_src_20261207_est",
+    "source_ids": [
+      "pl_src_20261207_est"
+    ],
+    "source_status": "qualified",
+    "verification": "web_direct_reprise_meme_article",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "pl_proof_20261207_nabu",
+    "type": "documented_summary",
+    "text": "Document bilingue signé Ralf Schmidt le 3 juin lors de la conférence de presse à Mulhouse : opposition explicite au site, solidarité avec Alsace Nature, demande d'arrêt de la procédure et d'alternatives sur des friches. Les estimations de surface (43 ha), énergie, chaleur, risques pour l'eau et biodiversité sont celles de l'association, non des mesures ou infractions constatées.",
+    "source_id": "pl_src_20261207_nabu",
+    "source_ids": [
+      "pl_src_20261207_nabu"
+    ],
+    "source_status": "qualified",
+    "verification": "document_primaire_pdf_texte_et_pages_1_4_controlees",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "pl_proof_20261207_nabu_oct",
+    "type": "documented_summary",
+    "text": "NABU Freiburg critique l'autorisation du 15 octobre, évoque terres agricoles, habitats protégés, chaleur non valorisée et enjeux électriques. Son président Ralf Schmidt demande d'étudier des implantations déjà artificialisées. Pas de recours propre de NABU établi.",
+    "source_id": "pl_src_20261207_nabu_oct",
+    "source_ids": [
+      "pl_src_20261207_nabu_oct"
+    ],
+    "source_status": "qualified",
+    "verification": "web_direct",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "pl_proof_20261207_bad",
+    "type": "documented_summary",
+    "text": "Annonce municipale du 4 décembre : présentation publique du projet par Microsoft au conseil du 8 décembre à 19 h 30, questions des habitants, avocats de la commune chargés d'exposer le stade de la procédure et les options juridiques. Réunion future au 7 décembre, aucune décision de recours, aucun avis favorable ou défavorable de la commune déduit.",
+    "source_id": "pl_src_20261207_bad",
+    "source_ids": [
+      "pl_src_20261207_bad"
+    ],
+    "source_status": "qualified",
+    "verification": "web_direct_source_municipale",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "pl_proof_20261207_uvp",
+    "type": "documented_summary",
+    "text": "Le portail allemand indique le Regierungspräsidium Freiburg comme interlocuteur et la consultation du 1er juin au 3 juillet 2026. Il situe Bad Bellingen, Schliengen et Neuenburg-Steinenstadt à proximité du projet et décrit 356 850 m² dont 126 000 m² d'espaces verts. La proximité ne prouve aucune position municipale ; le rôle allemand ne vaut pas autorité délivrant les permis français.",
+    "source_id": "pl_src_20261207_uvp",
+    "source_ids": [
+      "pl_src_20261207_uvp"
+    ],
+    "source_status": "qualified",
+    "verification": "web_direct_portail_officiel",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "pl_proof_20261207_giroux",
+    "type": "documented_summary",
+    "text": "Selon la transcription fournie (vers 05:00–06:09), Thomas Giroux dit installer des panneaux pour sensibiliser, avoir lancé une pétition et redouter bruit, biodiversité et remplacement des cultures par des bâtiments. Son ratio électrique de 80 % du Haut-Rhin n'explicite pas le dénominateur ; ne pas le reprendre comme mesure.",
+    "source_id": "pl_src_r03",
+    "source_ids": [
+      "pl_src_r03"
+    ],
+    "source_status": "qualified",
+    "verification": "transcription_xlsx_non_revisionnee",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "pl_proof_20261207_herrmann",
+    "type": "documented_summary",
+    "text": "Selon la transcription (06:09–07:18), Mathieu Herrmann cultive 11 ha en bio sur les terres concernées et redoute que la chaleur aggrave le stress thermique des cultures. Il reconnaît l'utilité des services numériques. Aucun effet thermique mesuré ni rejet de principe établi.",
+    "source_id": "pl_src_r03",
+    "source_ids": [
+      "pl_src_r03"
+    ],
+    "source_status": "qualified",
+    "verification": "transcription_xlsx_non_revisionnee",
+    "recorded_at": "2026-12-07"
+  },
+  {
+    "id": "pl_proof_20261207_collectif",
+    "type": "documented_summary",
+    "text": "Selon la transcription (07:18–08:21), les membres d'IA pas moyen soutiennent Thomas Giroux, organisent un atelier d'affiches et critiquent la promesse d'emplois, le renouvellement des serveurs, les déchets et la consommation de ressources. Les intervenants non nommés ne sont pas individualisés.",
+    "source_id": "pl_src_r03",
+    "source_ids": [
+      "pl_src_r03"
+    ],
+    "source_status": "qualified",
+    "verification": "transcription_xlsx_non_revisionnee",
+    "recorded_at": "2026-12-07"
   }
 ]

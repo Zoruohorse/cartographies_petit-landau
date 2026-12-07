@@ -41,7 +41,7 @@
     "confidence": "high",
     "status": "confirmed",
     "date_basis": "Présence de Microsoft sur le projet de Petit-Landau attestée lors de la réunion publique de juin 2025",
-    "summary": "Première position ou participation documentée : Microsoft annonce un investissement supérieur à deux milliards d'euros en Alsace et porte le futur centre de données cloud/IA.",
+    "summary": "Première position ou participation documentée : Microsoft porte le projet cloud/IA, avec investissement annoncé de l'ordre de 2 Md€ et 200 emplois directs permanents selon la presse. La commune de Bad Bellingen annonce sa présentation publique le 8 décembre ; ni tenue ni résultat constatés au 7 décembre.",
     "role_only": false
   },
   {
@@ -56,7 +56,7 @@
     "confidence": "medium",
     "status": "confirmed",
     "date_basis": "Première mention retenue à la date de la publication ou de collecte de la source pl_src_r54 ; ne démontre pas la première implication réelle.",
-    "summary": "Première position ou participation documentée : Olivier Becht décrit son rôle d'intermédiaire entre Microsoft et des acteurs territoriaux français pour trouver un site après des recherches difficiles.",
+    "summary": "Première position ou participation documentée : Olivier Becht défend les retombées économiques locales du projet et son rôle d'intermédiaire ; la presse du 30 novembre rappelle sa défense de l'investissement et de l'effet d'entraînement. Les emplois et recettes restent annoncés.",
     "role_only": false
   },
   {
@@ -104,6 +104,24 @@
     "date_basis": "Société pétitionnaire identifiée dans l'enquête publique ouverte le 1er juin",
     "summary": "Première position ou participation documentée : La société Microsoft 1985 France Sàrl est pétitionnaire de l'autorisation environnementale et des permis de construire de Petit-Landau et Hombourg.",
     "role_only": false
+  },
+  {
+    "id": "timeline_first_actor_pl_regierungsprasidium",
+    "actor_id": "actor_pl_regierungsprasidium",
+    "event_type": "first_documented_mention",
+    "date": "2026-06-01",
+    "date_precision": "day",
+    "source_ids": [
+      "pl_src_20261207_uvp"
+    ],
+    "evidence_ids": [
+      "pl_proof_20261207_uvp"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Début de la consultation indiqué par le portail UVP, date de publication du portail non établie.",
+    "summary": "Autorité régionale allemande indiquée comme interlocuteur dans le portail UVP pour la consultation publique du 1er juin au 3 juillet. Rôle procédural transfrontalier, pas de compétence d'autorisation française ni position politique établie.",
+    "role_only": true
   },
   {
     "id": "timeline_first_actor_0003",
@@ -162,7 +180,7 @@
     "confidence": "high",
     "status": "confirmed",
     "date_basis": "Annonce de la création du collectif lors de la conférence du 3 juin",
-    "summary": "Première position ou participation documentée : Le collectif organise les mobilisations des 22 juin, 28 août, 19 septembre et 12 octobre contre l'implantation de Microsoft et demande davantage de débat.",
+    "summary": "Première position ou participation documentée : IA pas moyen poursuit la contestation de l'implantation Microsoft. Le reportage RTS montre, selon sa transcription, un atelier d'affiches et le soutien à Thomas Giroux ; critiques de l'emploi annoncé, des déchets et des ressources. Le 30 novembre le collectif est cité parmi les demandeurs de moratoire, sans recours propre confirmé.",
     "role_only": false
   },
   {
@@ -178,7 +196,7 @@
     "confidence": "high",
     "status": "confirmed",
     "date_basis": "Opposition exprimée par Alsace Nature lors de la conférence du 3 juin",
-    "summary": "Première position ou participation documentée : Alsace Nature oppose publiquement au projet et demande moratoire et transparence; un recours est annoncé, sans jugement démontré.",
+    "summary": "Première position ou participation documentée : Alsace Nature maintient son opposition et ses demandes de moratoire et de transparence ; le 30 novembre la presse annonce un recours contre l'autorisation environnementale du 15 octobre d'ici mi-décembre. Aucun dépôt confirmé au 7 décembre. NABU Freiburg exprime sa solidarité dès le 3 juin.",
     "role_only": false
   },
   {
@@ -257,6 +275,48 @@
     "role_only": false
   },
   {
+    "id": "timeline_first_actor_pl_nabu",
+    "actor_id": "actor_pl_nabu",
+    "event_type": "first_documented_mention",
+    "date": "2026-06-03",
+    "date_precision": "day",
+    "source_ids": [
+      "pl_src_20261207_nabu",
+      "pl_src_20261207_nabu_oct",
+      "pl_src_20261207_est"
+    ],
+    "evidence_ids": [
+      "pl_proof_20261207_nabu",
+      "pl_proof_20261207_nabu_oct",
+      "pl_proof_20261207_est"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date de la prise de position bilingue signée le 3 juin, non première prise de parole historique.",
+    "summary": "Association de protection de la nature du Rhin supérieur ; demande l'arrêt de la procédure et un autre site dès le 3 juin 2026 en solidarité avec Alsace Nature. Réitère sa critique de l'autorisation en octobre. Aucun recours déposé par NABU établi.",
+    "role_only": false
+  },
+  {
+    "id": "timeline_first_actor_pl_ralf_schmidt",
+    "actor_id": "actor_pl_ralf_schmidt",
+    "event_type": "first_documented_mention",
+    "date": "2026-06-03",
+    "date_precision": "day",
+    "source_ids": [
+      "pl_src_20261207_nabu",
+      "pl_src_20261207_nabu_oct"
+    ],
+    "evidence_ids": [
+      "pl_proof_20261207_nabu",
+      "pl_proof_20261207_nabu_oct"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date de la prise de position bilingue signée le 3 juin, non première prise de parole historique.",
+    "summary": "Président de NABU Freiburg, signataire de la prise de position bilingue du 3 juin et auteur des critiques rapportées le 26 octobre ; préconise des sites déjà artificialisés. Aucun recours personnel établi.",
+    "role_only": false
+  },
+  {
     "id": "timeline_first_actor_0064",
     "actor_id": "actor_0064",
     "event_type": "first_documented_mention",
@@ -268,7 +328,7 @@
     "confidence": "medium",
     "status": "confirmed",
     "date_basis": "Première mention retenue à la date de la publication ou de collecte de la source pl_src_r47 ; ne démontre pas la première implication réelle.",
-    "summary": "Première mention du rôle documenté : Le maire de Bad Bellingen évoque une passerelle transfrontalière pouvant supporter une future conduite de chaleur Microsoft; aucun financement ou contrat n'est confirmé.",
+    "summary": "Première mention du rôle documenté : Carsten Vogelpohl, maire de Bad Bellingen, évoque une passerelle piétons-cyclistes susceptible de supporter une conduite de chaleur. La municipalité annonce une réunion avec Microsoft et ses avocats le 8 décembre ; aucun avis personnel sur le projet ni décision de recours déduit de ces démarches.",
     "role_only": true
   },
   {
@@ -599,7 +659,7 @@
     "confidence": "high",
     "status": "confirmed",
     "date_basis": "Vote favorable du conseil du 7 juillet 2026, relaté le 8 juillet",
-    "summary": "Première position ou participation documentée : Le conseil municipal de Petit-Landau vote le 7 juillet par quatorze voix pour et une abstention.",
+    "summary": "Première position ou participation documentée : Le conseil municipal de Petit-Landau vote favorablement le 7 juillet ; il évoque le 3 novembre un comité consultatif sur la passerelle franco-allemande, susceptible d'intégrer une conduite de chaleur. Aucun financement ni convention de chaleur confirmé.",
     "role_only": false
   },
   {
@@ -884,7 +944,7 @@
     "confidence": "high",
     "status": "confirmed",
     "date_basis": "Diffusion de l'émission RTS Mise au point du 1er novembre 2026, confirmée par la fiche de l'épisode",
-    "summary": "Première position ou participation documentée : Thomas Giroux, habitant de Petit-Landau interrogé par la RTS, affiche son opposition et explique participer à une pétition, inquiet des nuisances et des terres agricoles.",
+    "summary": "Première position ou participation documentée : Thomas Giroux, riverain de Petit-Landau, s'oppose au site, lance une pétition et installe des affiches pour sensibiliser. Il redoute bruit, impacts sur les milieux naturels et artificialisation. Son chiffre électrique est une estimation militante au dénominateur non précisé.",
     "role_only": false
   },
   {
@@ -899,7 +959,29 @@
     "confidence": "high",
     "status": "confirmed",
     "date_basis": "Diffusion de l'émission RTS Mise au point du 1er novembre 2026, confirmée par la fiche de l'épisode",
-    "summary": "Première position ou participation documentée : Mathieu Herrmann, agriculteur biologique sur les parcelles concernées, exprime une inquiétude sur la chaleur et l'agriculture, sans rejeter par principe l'infrastructure numérique.",
+    "summary": "Première position ou participation documentée : Mathieu Herrmann, agriculteur biologique, cultive 11 ha selon le reportage RTS et exprime des craintes concernant la chaleur et le rendement agricole. Il reconnaît l'importance du numérique ; pas de rejet de principe ni de perte de rendement mesurée attribués.",
     "role_only": false
+  },
+  {
+    "id": "timeline_first_actor_pl_bad_bellingen",
+    "actor_id": "actor_pl_bad_bellingen",
+    "event_type": "first_documented_mention",
+    "date": "2026-11-04",
+    "date_precision": "day",
+    "source_ids": [
+      "pl_src_20261207_3",
+      "pl_src_20261207_bad",
+      "pl_src_20261207_uvp"
+    ],
+    "evidence_ids": [
+      "pl_proof_20261207_3",
+      "pl_proof_20261207_bad",
+      "pl_proof_20261207_uvp"
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "date_basis": "Date de publication de l'article concernant la passerelle et la commune, confirmée comme acteur par sa propre annonce du 4 décembre.",
+    "summary": "Commune allemande en face du site. Échanges sur la passerelle et récupération éventuelle de chaleur ; annonce le 4 décembre une réunion publique le 8 décembre avec Microsoft et ses avocats sur les options juridiques. Aucune décision de recours ni position globale établie.",
+    "role_only": true
   }
 ]

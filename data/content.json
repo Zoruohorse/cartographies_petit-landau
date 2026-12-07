@@ -1,6 +1,6 @@
 {
-  "project_status": "Au 7 novembre 2026 : autorisation environnementale le 15 octobre, permis de construire le 27 octobre. Recours annoncés, non présumés déposés ou jugés. Pas de mise en service constatée.",
-  "project_summary": "Campus Microsoft d'environ 36 ha à Petit-Landau/Hombourg, avec raccordement RTE; plus de 2 Md€ annoncés, forte contestation environnementale.",
+  "project_status": "Au 7 décembre 2026 : autorisation environnementale du 15 octobre, permis du 27 octobre. Alsace Nature annonce une démarche contre l'arrêté d'ici mi-décembre ; aucun dépôt ni jugement confirmé. Réunion publique avec Microsoft à Bad Bellingen prévue le 8 décembre. Chantier annoncé fin 2027, pas de mise en service constatée.",
+  "project_summary": "Campus Microsoft d'environ 36 ha à Petit-Landau/Hombourg, avec raccordement RTE, investissement annoncé d'environ 2 Md€ ; opposition franco-allemande documentée dès juin 2026.",
   "milestones": [
     {
       "date": "2024-05-13",
@@ -52,6 +52,16 @@
       "details": "Ouverture du dossier Microsoft, RTE, permis et urbanisme jusqu'au 3 juillet.",
       "evidence_ids": [
         "pl_proof_075"
+      ]
+    },
+    {
+      "date": "2026-06-03",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Prise de position franco-allemande de NABU Freiburg",
+      "details": "Document signé par Ralf Schmidt lors de la conférence de presse à Mulhouse : solidarité avec Alsace Nature et demande de stopper la procédure.",
+      "evidence_ids": [
+        "pl_proof_20261207_nabu"
       ]
     },
     {
@@ -158,6 +168,16 @@
       ]
     },
     {
+      "date": "2026-10-26",
+      "period_precision": "day",
+      "status": "reported",
+      "title": "NABU critique l’autorisation environnementale",
+      "details": "DNA rapporte la réaction de l'association allemande à l'arrêté du 15 octobre et sa demande d'alternatives foncières.",
+      "evidence_ids": [
+        "pl_proof_20261207_nabu_oct"
+      ]
+    },
+    {
       "date": "2026-10-27",
       "period_precision": "day",
       "status": "documented",
@@ -175,6 +195,47 @@
       "details": "Comité consultatif envisagé; échange de chaleur potentiel à l'étude.",
       "evidence_ids": [
         "pl_proof_067"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "period_precision": "day",
+      "status": "reported",
+      "title": "Échéance du recours d’Alsace Nature annoncée",
+      "details": "Selon la presse, recours contre l'arrêté préfectoral prévu d'ici mi-décembre ; pas de dépôt confirmé au 7 décembre.",
+      "evidence_ids": [
+        "pl_proof_20261207_2",
+        "pl_proof_20261207_est"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Bad Bellingen annonce un échange public avec Microsoft",
+      "details": "Communiqué municipal : réunion du 8 décembre et présentation des options juridiques par ses avocats.",
+      "evidence_ids": [
+        "pl_proof_20261207_bad"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "period_precision": "day",
+      "status": "forecast",
+      "title": "Réunion publique annoncée à Bad Bellingen",
+      "details": "Présentation du centre, questions des habitants et point juridique prévus ; événement futur au 7 décembre.",
+      "evidence_ids": [
+        "pl_proof_20261207_bad"
+      ]
+    },
+    {
+      "date": "2027",
+      "period_precision": "year",
+      "status": "forecast",
+      "title": "Début de chantier annoncé pour fin 2027",
+      "details": "Calendrier rapporté le 30 novembre, non travaux engagés ; divergences de dates antérieures conservées.",
+      "evidence_ids": [
+        "pl_proof_20261207_est"
       ]
     },
     {
@@ -294,6 +355,33 @@
       "qualifier": "Aucun contrat d'acheminement transfrontalier opérationnel.",
       "evidence_ids": [
         "pl_proof_067"
+      ]
+    },
+    {
+      "label": "Comparaison électrique publiée le 30 novembre",
+      "value": "1,5 TWh/an ; 91 % de la consommation résidentielle du Haut-Rhin selon DNA",
+      "qualifier": "Le corpus antérieur et NABU citent environ 80 % ; année et dénominateur à vérifier. Ne pas assimiler au total de consommation du département.",
+      "evidence_ids": [
+        "pl_proof_20261207_2",
+        "pl_proof_20261207_nabu"
+      ]
+    },
+    {
+      "label": "Échéance de recours annoncée",
+      "value": "Mi-décembre 2026",
+      "qualifier": "Démarche envisagée par Alsace Nature contre l'autorisation environnementale ; non dépôt constaté.",
+      "evidence_ids": [
+        "pl_proof_20261207_2",
+        "pl_proof_20261207_est"
+      ]
+    },
+    {
+      "label": "Périmètre du portail UVP allemand",
+      "value": "356 850 m² dont 126 000 m² d’espaces verts",
+      "qualifier": "Description du projet dans le portail officiel, non mesure d'artificialisation réalisée. Les 43 ha cités par NABU relèvent de son argumentaire.",
+      "evidence_ids": [
+        "pl_proof_20261207_uvp",
+        "pl_proof_20261207_nabu"
       ]
     }
   ]

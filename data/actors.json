@@ -4,7 +4,7 @@
     "type": "project",
     "name": "Centre de données Microsoft — Petit-Landau/Hombourg",
     "short_name": "Microsoft Petit-Landau",
-    "description": "Environ 36 ha; arrêté environnemental du 15 octobre et permis de construire des deux communes délivrés le 27 octobre 2026; pas de mise en service constatée.",
+    "description": "Campus Microsoft d'environ 36 ha ; autorisation environnementale du 15 octobre et permis du 27 octobre 2026 ; recours annoncé par Alsace Nature d'ici mi-décembre, aucun dépôt confirmé ; chantier prévu fin 2027 selon presse, pas de mise en service constatée.",
     "categories": [
       "project"
     ],
@@ -14,7 +14,7 @@
       }
     ],
     "display_in_cards": false,
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0002",
@@ -175,7 +175,7 @@
       "elus-fav"
     ],
     "display_in_cards": true,
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-07",
     "timeline_category": "elus"
   },
   {
@@ -193,7 +193,7 @@
       "orgs"
     ],
     "display_in_cards": true,
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-07",
     "timeline_category": "associations"
   },
   {
@@ -211,7 +211,7 @@
       "orgs"
     ],
     "display_in_cards": true,
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-07",
     "timeline_category": "associations"
   },
   {
@@ -301,7 +301,7 @@
       "porteurs"
     ],
     "display_in_cards": true,
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-07",
     "timeline_category": "entreprises"
   },
   {
@@ -517,7 +517,7 @@
       "elus-fav"
     ],
     "display_in_cards": true,
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-07",
     "timeline_category": "collectivites"
   },
   {
@@ -877,7 +877,7 @@
       "opposants"
     ],
     "display_in_cards": true,
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-07",
     "timeline_category": "other"
   },
   {
@@ -895,7 +895,7 @@
       "opposants"
     ],
     "display_in_cards": true,
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-07",
     "timeline_category": "other"
   },
   {
@@ -1057,7 +1057,7 @@
       "context"
     ],
     "display_in_cards": true,
-    "updated_at": "2026-11-07",
+    "updated_at": "2026-12-07",
     "timeline_category": "elus"
   },
   {
@@ -1095,5 +1095,77 @@
     "display_in_cards": true,
     "updated_at": "2026-11-07",
     "timeline_category": "elus"
+  },
+  {
+    "id": "actor_pl_nabu",
+    "type": "actor",
+    "name": "NABU Freiburg e.V.",
+    "short_name": "NABU Freiburg e.V.",
+    "description": "Association de protection de la nature du Rhin supérieur ; demande l'arrêt de la procédure et un autre site dès le 3 juin 2026 en solidarité avec Alsace Nature. Réitère sa critique de l'autorisation en octobre. Aucun recours déposé par NABU établi.",
+    "roles": [
+      {
+        "label": "Association de protection de la nature du Rhin supérieur ; demande l'arrêt de la procédure et un autre site dès le 3 juin 2026 en solidarité avec Alsace Nature. Réitère sa critique de l'autorisation en octobre. Aucun recours déposé par NABU établi."
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "display_in_cards": true,
+    "updated_at": "2026-12-07",
+    "timeline_category": "associations"
+  },
+  {
+    "id": "actor_pl_ralf_schmidt",
+    "type": "actor",
+    "name": "Ralf Schmidt",
+    "short_name": "Ralf Schmidt",
+    "description": "Président de NABU Freiburg, signataire de la prise de position bilingue du 3 juin et auteur des critiques rapportées le 26 octobre ; préconise des sites déjà artificialisés. Aucun recours personnel établi.",
+    "roles": [
+      {
+        "label": "Président de NABU Freiburg, signataire de la prise de position bilingue du 3 juin et auteur des critiques rapportées le 26 octobre ; préconise des sites déjà artificialisés. Aucun recours personnel établi."
+      }
+    ],
+    "categories": [
+      "opposants"
+    ],
+    "display_in_cards": true,
+    "updated_at": "2026-12-07",
+    "timeline_category": "other"
+  },
+  {
+    "id": "actor_pl_bad_bellingen",
+    "type": "actor",
+    "name": "Commune de Bad Bellingen",
+    "short_name": "Commune de Bad Bellingen",
+    "description": "Commune allemande en face du site. Échanges sur la passerelle et récupération éventuelle de chaleur ; annonce le 4 décembre une réunion publique le 8 décembre avec Microsoft et ses avocats sur les options juridiques. Aucune décision de recours ni position globale établie.",
+    "roles": [
+      {
+        "label": "Commune allemande en face du site. Échanges sur la passerelle et récupération éventuelle de chaleur ; annonce le 4 décembre une réunion publique le 8 décembre avec Microsoft et ses avocats sur les options juridiques. Aucune décision de recours ni position globale établie."
+      }
+    ],
+    "categories": [
+      "context"
+    ],
+    "display_in_cards": true,
+    "updated_at": "2026-12-07",
+    "timeline_category": "collectivites"
+  },
+  {
+    "id": "actor_pl_regierungsprasidium",
+    "type": "actor",
+    "name": "Regierungspräsidium Freiburg",
+    "short_name": "Regierungspräsidium Freiburg",
+    "description": "Autorité régionale allemande indiquée comme interlocuteur dans le portail UVP pour la consultation publique du 1er juin au 3 juillet. Rôle procédural transfrontalier, pas de compétence d'autorisation française ni position politique établie.",
+    "roles": [
+      {
+        "label": "Autorité régionale allemande indiquée comme interlocuteur dans le portail UVP pour la consultation publique du 1er juin au 3 juillet. Rôle procédural transfrontalier, pas de compétence d'autorisation française ni position politique établie."
+      }
+    ],
+    "categories": [
+      "context"
+    ],
+    "display_in_cards": true,
+    "updated_at": "2026-12-07",
+    "timeline_category": "institutions"
   }
 ]

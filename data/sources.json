@@ -331,5 +331,75 @@
     "provenance": "Petit l.xlsx, ressource 38 : votes municipaux chiffrés",
     "verification": "full_text_supplied_in_workbook",
     "status": "qualified_url"
+  },
+  {
+    "id": "pl_src_20261207_2",
+    "publisher": "DNA",
+    "title": "À Petit-Landau, le projet d’hyper data center avance malgré les inquiétudes de riverains et d’associations",
+    "url": "https://www.dna.fr/economie/2026/11/30/a-petit-landau-le-projet-d-hyper-data-center-avance-malgre-les-inquietudes-de-riverains-et-d-associations",
+    "published_at": "2026-11-30",
+    "provenance": "MAJ - Petit-Landau - 07-12-2026.xlsx ligne 2",
+    "verification": "extrait_xlsx_et_chapeau_web",
+    "status": "qualified_url"
+  },
+  {
+    "id": "pl_src_20261207_3",
+    "publisher": "DNA",
+    "title": "Le projet de centre de données en toile de fond du conseil municipal",
+    "url": "https://www.dna.fr/politique/2026/11/04/le-projet-de-centre-de-donnees-en-toile-de-fond-du-conseil-municipal",
+    "published_at": "2026-11-04",
+    "provenance": "MAJ - Petit-Landau - 07-12-2026.xlsx ligne 3",
+    "verification": "extrait_xlsx",
+    "status": "qualified_url"
+  },
+  {
+    "id": "pl_src_20261207_est",
+    "publisher": "L’Est Républicain",
+    "title": "En Alsace, à Petit-Landau, le projet d’hyper datacenter avance malgré les inquiétudes",
+    "url": "https://www.estrepublicain.fr/economie/2026/11/30/en-alsace-a-petit-landau-le-projet-d-hyper-datacenter-avance-malgre-les-inquietudes",
+    "published_at": "2026-11-30",
+    "provenance": "Recherche complémentaire du 7 décembre 2026",
+    "verification": "web_direct_reprise_meme_article",
+    "status": "qualified_url"
+  },
+  {
+    "id": "pl_src_20261207_nabu",
+    "publisher": "NABU Freiburg e.V.",
+    "title": "Prise de position concernant le projet de construction du méga-centre de données Microsoft à Petit-Landau / Hombourg",
+    "url": "https://www.nabu-freiburg.de/app/download/8616391063/Stellungnahme_Bilingue_NABU_Freiburg_Mit_Logo-Kopie.pdf?t=1783503614",
+    "published_at": "2026-06-03",
+    "provenance": "Recherche complémentaire du 7 décembre 2026",
+    "verification": "document_primaire_pdf_texte_et_pages_1_4_controlees",
+    "status": "qualified_url"
+  },
+  {
+    "id": "pl_src_20261207_nabu_oct",
+    "publisher": "DNA",
+    "title": "Centre de données à Petit-Landau : une association allemande critique l’arrêté préfectoral",
+    "url": "https://uat-cdn-s-www.dna.fr/economie/2026/10/26/centre-de-donnees-a-petit-landau-une-association-allemande-critique-l-arrete-prefectoral",
+    "published_at": "2026-10-26",
+    "provenance": "Recherche complémentaire du 7 décembre 2026",
+    "verification": "web_direct",
+    "status": "qualified_url"
+  },
+  {
+    "id": "pl_src_20261207_bad",
+    "publisher": "Commune de Bad Bellingen",
+    "title": "Information zum geplanten Rechenzentrum",
+    "url": "https://www.gemeinde-bad-bellingen.de/de/Aktuelles/Gemeindenachrichten/Gemeindenachricht?id=3987&item=article&view=publish",
+    "published_at": "2026-12-04",
+    "provenance": "Recherche complémentaire du 7 décembre 2026",
+    "verification": "web_direct_source_municipale",
+    "status": "qualified_url"
+  },
+  {
+    "id": "pl_src_20261207_uvp",
+    "publisher": "Portail allemand UVP / Regierungspräsidium Freiburg",
+    "title": "Microsoft 1985 France Sàrl, Bau und Betrieb eines Rechenzentrums in Petit Landau und Hombourg",
+    "url": "https://www.uvp-verbund.de/trefferanzeige?docuuid=44acd6ce-aea7-44f9-85ff-a4e7772240c8",
+    "published_at": null,
+    "provenance": "Recherche complémentaire du 7 décembre 2026",
+    "verification": "web_direct_portail_officiel",
+    "status": "qualified_url"
   }
 ]

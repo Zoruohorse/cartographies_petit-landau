@@ -11,10 +11,12 @@
     },
     {
       "title": "⚡ Demande électrique",
-      "text": "La MRAe estime la consommation projetée à plus de 1 500 GWh/an, ordre de grandeur proche de 80 % de celle des ménages du Haut-Rhin. Les opposants contestent son opportunité; aucun détournement d'une centrale hydraulique précise n'est établi.",
+      "text": "Consommation projetée d'environ 1,5 TWh/an. DNA cite 91 % de la consommation résidentielle du Haut-Rhin le 30 novembre, NABU environ 80 % en juin ; les dénominateurs et années doivent être comparés, aucun ratio à la consommation totale établi.",
       "evidence_ids": [
         "pl_proof_065",
-        "pl_proof_010"
+        "pl_proof_010",
+        "pl_proof_20261207_2",
+        "pl_proof_20261207_nabu"
       ]
     },
     {
@@ -51,11 +53,13 @@
     },
     {
       "title": "⚖️ Autorisations et recours",
-      "text": "L'autorisation environnementale a été délivrée le 15 octobre et les permis le 27 octobre. Des recours sont annoncés, mais aucun jugement d'annulation n'est établi.",
+      "text": "Autorisation du 15 octobre et permis du 27 octobre. Alsace Nature annonce un recours contre l'arrêté préfectoral d'ici mi-décembre selon la presse du 30 novembre ; aucun dépôt ni jugement confirmé.",
       "evidence_ids": [
         "pl_proof_062",
         "pl_proof_061",
-        "pl_proof_003"
+        "pl_proof_003",
+        "pl_proof_20261207_2",
+        "pl_proof_20261207_est"
       ]
     },
     {
@@ -84,10 +88,11 @@
     },
     {
       "title": "♻️ Chaleur franco-allemande",
-      "text": "Une passerelle envisagée vers Bad Bellingen pourrait un jour faciliter une récupération thermique, sous conditions de faisabilité et de financement non démontrées.",
+      "text": "Passerelle piétons-cyclistes envisagée entre Petit-Landau et Bad Bellingen, support potentiel d'une conduite de chaleur. Le conseil du 3 novembre évoque un comité consultatif ; aucune récupération contractualisée.",
       "evidence_ids": [
         "pl_proof_067",
-        "pl_proof_068"
+        "pl_proof_068",
+        "pl_proof_20261207_3"
       ]
     },
     {
@@ -97,6 +102,21 @@
         "pl_proof_020",
         "pl_proof_028",
         "pl_proof_073"
+      ]
+    },
+    {
+      "title": "🌍 Opposition transfrontalière et alternatives foncières",
+      "text": "NABU Freiburg conteste l'implantation dès le 3 juin et exprime sa solidarité avec Alsace Nature. Ralf Schmidt renouvelle les critiques après l'arrêté en octobre ; préoccupations sur les sols, l'eau, la chaleur et l'énergie, et préférence pour les friches. Aucun recours propre de NABU établi.",
+      "evidence_ids": [
+        "pl_proof_20261207_nabu",
+        "pl_proof_20261207_nabu_oct"
+      ]
+    },
+    {
+      "title": "🌱 Chaleur et cultures agricoles",
+      "text": "Mathieu Herrmann craint une aggravation du stress thermique des cultures bio et des pertes de rendement ; il s'agit d'une inquiétude exprimée, pas de mesures d'exploitation.",
+      "evidence_ids": [
+        "pl_proof_20261207_herrmann"
       ]
     }
   ],
@@ -118,17 +138,20 @@
     },
     {
       "title": "Recours annoncé ≠ recours déposé",
-      "text": "Les opposants déclarent préparer des recours. Il faut obtenir les actes de saisine et décisions de justice avant de décrire un contentieux comme tranché.",
+      "text": "Alsace Nature annonce un recours d'ici mi-décembre contre l'arrêté du 15 octobre. Vérifier la juridiction effectivement saisie, la date et les actes ; aucun dépôt établi au 7 décembre.",
       "evidence_ids": [
         "pl_proof_003",
-        "pl_proof_011"
+        "pl_proof_011",
+        "pl_proof_20261207_2",
+        "pl_proof_20261207_est"
       ]
     },
     {
       "title": "Calendrier industriel divergent",
-      "text": "Les articles présentent des lancements de chantier fin 2027 ou 2029; ne pas inscrire une date ferme de mise en service.",
+      "text": "Le 30 novembre, la presse situe le début des travaux fin 2027 ; les calendriers antérieurs divergent. Aucun chantier engagé ni mise en service établi par ce seul article.",
       "evidence_ids": [
-        "pl_proof_071"
+        "pl_proof_071",
+        "pl_proof_20261207_est"
       ]
     },
     {
@@ -147,9 +170,12 @@
     },
     {
       "title": "Énergie : GWh annuels",
-      "text": "Plus de 1 500 GWh/an représentent une estimation de consommation et non une puissance en MW ni une réservation de production hydroélectrique locale.",
+      "text": "1,5 TWh/an estimés, non puissance en MW. Comparaisons à la consommation résidentielle : 91 % selon DNA, environ 80 % selon NABU et le corpus antérieur. Dénominateurs et années à vérifier ; le verbatim de Thomas Giroux n'établit pas le ratio au total départemental.",
       "evidence_ids": [
-        "pl_proof_065"
+        "pl_proof_065",
+        "pl_proof_20261207_2",
+        "pl_proof_20261207_nabu",
+        "pl_proof_20261207_giroux"
       ]
     },
     {
@@ -219,6 +245,30 @@
       "evidence_ids": [
         "pl_proof_064"
       ]
+    },
+    {
+      "title": "Bad Bellingen : réunion annoncée le 8 décembre",
+      "text": "La commune annonce une présentation publique de Microsoft et des options juridiques par ses avocats. Aucun vote, recours ni résultat de réunion établi au 7 décembre.",
+      "evidence_ids": [
+        "pl_proof_20261207_bad"
+      ]
+    },
+    {
+      "title": "Transfrontière et périmètre des oppositions",
+      "text": "La solidarité NABU–Alsace Nature est explicitement documentée. Ne pas en déduire une stratégie judiciaire commune, une position de toutes les communes allemandes, ou l'implication des militants suisses de Beringen.",
+      "evidence_ids": [
+        "pl_proof_20261207_nabu",
+        "pl_proof_20261207_uvp",
+        "pl_proof_20261207_4"
+      ]
+    },
+    {
+      "title": "Surface et risques allégués par NABU",
+      "text": "Le portail UVP indique 35,685 ha, contre environ 43 ha dans la prise de position de NABU. Vérifier les périmètres ; les craintes de rejets thermiques et de contamination ne prouvent pas des rejets effectifs.",
+      "evidence_ids": [
+        "pl_proof_20261207_uvp",
+        "pl_proof_20261207_nabu"
+      ]
     }
   ],
   "sources": [
@@ -261,5 +311,5 @@
     "pl_src_r38"
   ],
   "method": "54 entrées du classeur relues; acteurs, avis, votes et hypothèses séparés, chaque prise de position et relation citée.",
-  "updated_at": "2026-11-07"
+  "updated_at": "2026-12-07"
 }
