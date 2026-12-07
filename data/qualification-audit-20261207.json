@@ -17,7 +17,7 @@
     "claims": 64,
     "evidence": 89,
     "relations": 88,
-    "sources": 44,
+    "sources": 43,
     "dated": 64,
     "milestones": 25,
     "griefs": 14,
@@ -37,10 +37,10 @@
     {
       "line": 3,
       "origin": "xlsx",
-      "source_id": "pl_src_20261207_3",
+      "source_id": "pl_src_r02",
       "evidence_id": "pl_proof_20261207_3",
-      "url": "https://www.dna.fr/politique/2026/11/04/le-projet-de-centre-de-donnees-en-toile-de-fond-du-conseil-municipal",
-      "disposition": "nouvelle URL",
+      "url": "https://www.dna.fr/politique/2026/11/04/le-projet-de-centre-de-donnees-en-toile-fond-du-conseil-municipal",
+      "disposition": "URL existante, preuve complétée (correction de la variante de saisie)",
       "summary": "Ressource déjà référencée. Le conseil de Petit-Landau du 3 novembre évoque la création d'un comité consultatif sur la passerelle piétons-cyclistes vers Bad Bellingen, pouvant également porter une conduite de récupération de chaleur, d'après le maire allemand. Ni vote précis, ni contrat, ni financement établis dans l'extrait."
     },
     {
@@ -103,6 +103,7 @@
     "Deux URL Excel déjà référencées ; RTS exploitée comme transcription fournie non revue en vidéo, sans importer les acteurs suisses ou américains.",
     "NABU : date primaire du 3 juin, non date du 26 octobre. Aucun recours commun présumé.",
     "Réunion du 8 décembre et recours mi-décembre non réalisés au 7 décembre.",
-    "Contrôles structurels réalisés en JS ; script Python adapté non exécuté ; rendu navigateur non testé."
+    "Contrôles structurels réalisés en JS ; script Python adapté non exécuté ; rendu navigateur non testé.",
+    "Contrôle final : correction d'une variante erronée du slug DNA du 4 novembre ; URL exacte du classeur conservée sous pl_src_r02 et références remappées."
   ]
 }

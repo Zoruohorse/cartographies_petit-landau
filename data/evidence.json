@@ -951,9 +951,9 @@
     "id": "pl_proof_20261207_3",
     "type": "documented_summary",
     "text": "Ressource déjà référencée. Le conseil de Petit-Landau du 3 novembre évoque la création d'un comité consultatif sur la passerelle piétons-cyclistes vers Bad Bellingen, pouvant également porter une conduite de récupération de chaleur, d'après le maire allemand. Ni vote précis, ni contrat, ni financement établis dans l'extrait.",
-    "source_id": "pl_src_20261207_3",
+    "source_id": "pl_src_r02",
     "source_ids": [
-      "pl_src_20261207_3"
+      "pl_src_r02"
     ],
     "source_status": "qualified",
     "verification": "extrait_xlsx",
